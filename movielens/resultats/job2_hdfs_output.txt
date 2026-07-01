@@ -1,0 +1,4 @@
+Found 3 items
+-rw-r--r--   1 LENOVO supergroup          0 2026-06-10 18:55 /movielens/output/job2/_SUCCESS
+-rw-r--r--   1 LENOVO supergroup     240862 2026-06-10 18:55 /movielens/output/job2/part-r-00000
+-rw-r--r--   1 LENOVO supergroup     240843 2026-06-10 18:55 /movielens/output/job2/part-r-00001

@@ -1,0 +1,3 @@
+drwxr-xr-x   - LENOVO supergroup          0 2026-06-10 17:09 /movielens/ratings/year=2000
+drwxr-xr-x   - LENOVO supergroup          0 2026-06-10 17:09 /movielens/ratings/year=2000/month=12
+-rw-r--r--   1 LENOVO supergroup   24594131 2026-06-10 17:09 /movielens/ratings/year=2000/month=12/ratings_batch_000001.txt

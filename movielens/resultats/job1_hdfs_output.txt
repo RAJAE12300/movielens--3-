@@ -1,0 +1,6 @@
+Found 5 items
+-rw-r--r--   1 LENOVO supergroup          0 2026-06-10 18:42 /movielens/output/job1b_cooccurrence/_SUCCESS
+-rw-r--r--   1 LENOVO supergroup   17215385 2026-06-10 18:39 /movielens/output/job1b_cooccurrence/part-r-00000
+-rw-r--r--   1 LENOVO supergroup   17275432 2026-06-10 18:40 /movielens/output/job1b_cooccurrence/part-r-00001
+-rw-r--r--   1 LENOVO supergroup   16805248 2026-06-10 18:41 /movielens/output/job1b_cooccurrence/part-r-00002
+-rw-r--r--   1 LENOVO supergroup   16851955 2026-06-10 18:42 /movielens/output/job1b_cooccurrence/part-r-00003

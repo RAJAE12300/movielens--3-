@@ -1,0 +1,180 @@
+Action	1|Sanjuro (1962)|4,61|69
+Action	2|Seven Samurai (The Magnificent Seven) (Shichinin no samurai) (1954)|4,56|628
+Action	3|Godfather, The (1972)|4,52|2223
+Action	4|Raiders of the Lost Ark (1981)|4,48|2514
+Action	5|Star Wars: Episode IV - A New Hope (1977)|4,45|2991
+Action	6|Godfather: Part II, The (1974)|4,36|1692
+Action	7|Saving Private Ryan (1998)|4,34|2653
+Action	8|Matrix, The (1999)|4,32|2590
+Action	9|Princess Bride, The (1987)|4,30|2318
+Action	10|Boat, The (Das Boot) (1981)|4,30|1001
+Adventure	1|Sanjuro (1962)|4,61|69
+Adventure	2|Raiders of the Lost Ark (1981)|4,48|2514
+Adventure	3|Star Wars: Episode IV - A New Hope (1977)|4,45|2991
+Adventure	4|Lawrence of Arabia (1962)|4,40|831
+Adventure	5|Great Escape, The (1963)|4,38|696
+Adventure	6|Dersu Uzala (1974)|4,33|92
+Adventure	7|Princess Bride, The (1987)|4,30|2318
+Adventure	8|Star Wars: Episode V - The Empire Strikes Back (1980)|4,29|2990
+Adventure	9|Treasure of the Sierra Madre, The (1948)|4,29|453
+Adventure	10|African Queen, The (1951)|4,25|1057
+Animation	1|Close Shave, A (1995)|4,52|657
+Animation	2|Wrong Trousers, The (1993)|4,51|882
+Animation	3|Wallace & Gromit: The Best of Aardman Animation (1996)|4,43|438
+Animation	4|Grand Day Out, A (1992)|4,36|473
+Animation	5|Creature Comforts (1990)|4,34|274
+Animation	6|Toy Story 2 (1999)|4,22|1585
+Animation	7|Princess Mononoke, The (Mononoke Hime) (1997)|4,15|345
+Animation	8|Toy Story (1995)|4,15|2077
+Animation	9|Ghost in the Shell (Kokaku kidotai) (1995)|4,09|314
+Animation	10|Iron Giant, The (1999)|4,05|674
+Children's	1|Wizard of Oz, The (1939)|4,25|1718
+Children's	2|Toy Story 2 (1999)|4,22|1585
+Children's	3|Toy Story (1995)|4,15|2077
+Children's	4|Iron Giant, The (1999)|4,05|674
+Children's	5|Winnie the Pooh and the Blustery Day (1968)|3,99|221
+Children's	6|E.T. the Extra-Terrestrial (1982)|3,97|2269
+Children's	7|Fantasia (1940)|3,90|943
+Children's	8|Mary Poppins (1964)|3,89|1011
+Children's	9|Babe (1995)|3,89|1751
+Children's	10|Beauty and the Beast (1991)|3,89|1060
+Comedy	1|Close Shave, A (1995)|4,52|657
+Comedy	2|Wrong Trousers, The (1993)|4,51|882
+Comedy	3|Yojimbo (1961)|4,40|215
+Comedy	4|City Lights (1931)|4,39|271
+Comedy	5|General, The (1927)|4,37|206
+Comedy	6|Grand Day Out, A (1992)|4,36|473
+Comedy	7|Creature Comforts (1990)|4,34|274
+Comedy	8|Monty Python and the Holy Grail (1974)|4,34|1599
+Comedy	9|Life Is Beautiful (La Vita è bella) (1997)|4,33|1152
+Comedy	10|Sting, The (1973)|4,32|1049
+Crime	1|Godfather, The (1972)|4,52|2223
+Crime	2|Usual Suspects, The (1995)|4,52|1783
+Crime	3|Double Indemnity (1944)|4,42|551
+Crime	4|Godfather: Part II, The (1974)|4,36|1692
+Crime	5|Sting, The (1973)|4,32|1049
+Crime	6|M (1931)|4,30|308
+Crime	7|Some Like It Hot (1959)|4,30|832
+Crime	8|Pulp Fiction (1994)|4,28|2171
+Crime	9|GoodFellas (1990)|4,28|1657
+Crime	10|On the Waterfront (1954)|4,27|519
+Documentary	1|When We Were Kings (1996)|4,32|277
+Documentary	2|Decline of Western Civilization, The (1981)|4,27|62
+Documentary	3|Wonderful, Horrible Life of Leni Riefenstahl, The (Die Macht der Bilder) (1993)|4,26|62
+Documentary	4|Thin Blue Line, The (1988)|4,25|269
+Documentary	5|Stop Making Sense (1984)|4,23|239
+Documentary	6|War Room, The (1993)|4,23|132
+Documentary	7|42 Up (1998)|4,23|88
+Documentary	8|Paradise Lost: The Child Murders at Robin Hood Hills (1996)|4,21|159
+Documentary	9|Hoop Dreams (1994)|4,19|716
+Documentary	10|Hands on a Hard Body (1996)|4,16|92
+Drama	1|Seven Samurai (The Magnificent Seven) (Shichinin no samurai) (1954)|4,56|628
+Drama	2|Shawshank Redemption, The (1994)|4,55|2227
+Drama	3|Godfather, The (1972)|4,52|2223
+Drama	4|Schindler's List (1993)|4,51|2304
+Drama	5|Paths of Glory (1957)|4,47|230
+Drama	6|To Kill a Mockingbird (1962)|4,43|928
+Drama	7|Casablanca (1942)|4,41|1669
+Drama	8|World of Apu, The (Apur Sansar) (1959)|4,41|56
+Drama	9|Yojimbo (1961)|4,40|215
+Drama	10|One Flew Over the Cuckoo's Nest (1975)|4,39|1725
+Fantasy	1|Star Wars: Episode IV - A New Hope (1977)|4,45|2991
+Fantasy	2|E.T. the Extra-Terrestrial (1982)|3,97|2269
+Fantasy	3|Heavenly Creatures (1994)|3,87|477
+Fantasy	4|Willy Wonka and the Chocolate Factory (1971)|3,86|1313
+Fantasy	5|Big (1988)|3,86|1491
+Fantasy	6|Watership Down (1978)|3,84|305
+Fantasy	7|Excalibur (1981)|3,81|742
+Fantasy	8|Faraway, So Close (In Weiter Ferne, So Nah!) (1993)|3,71|66
+Fantasy	9|20,000 Leagues Under the Sea (1954)|3,70|575
+Fantasy	10|Time Bandits (1981)|3,69|1010
+Film-Noir	1|Sunset Blvd. (a.k.a. Sunset Boulevard) (1950)|4,49|470
+Film-Noir	2|Double Indemnity (1944)|4,42|551
+Film-Noir	3|Maltese Falcon, The (1941)|4,40|1043
+Film-Noir	4|Chinatown (1974)|4,34|1185
+Film-Noir	5|Manchurian Candidate, The (1962)|4,33|765
+Film-Noir	6|Big Sleep, The (1946)|4,31|541
+Film-Noir	7|Strangers on a Train (1951)|4,30|482
+Film-Noir	8|M (1931)|4,30|308
+Film-Noir	9|Notorious (1946)|4,29|445
+Film-Noir	10|Blade Runner (1982)|4,27|1800
+Horror	1|Young Frankenstein (1974)|4,25|1193
+Horror	2|Psycho (1960)|4,22|1263
+Horror	3|Alien (1979)|4,16|2024
+Horror	4|Shining, The (1980)|4,10|1087
+Horror	5|Jaws (1975)|4,09|1697
+Horror	6|Nosferatu (Nosferatu, eine Symphonie des Grauens) (1922)|3,99|238
+Horror	7|Frankenstein (1931)|3,98|406
+Horror	8|Exorcist, The (1973)|3,96|885
+Horror	9|Invasion of the Body Snatchers (1956)|3,91|628
+Horror	10|Bride of Frankenstein (1935)|3,91|216
+Musical	1|Singin' in the Rain (1952)|4,28|751
+Musical	2|Wizard of Oz, The (1939)|4,25|1718
+Musical	3|This Is Spinal Tap (1984)|4,18|1118
+Musical	4|Shall We Dance? (1937)|4,17|175
+Musical	5|My Fair Lady (1964)|4,15|636
+Musical	6|Top Hat (1935)|4,15|251
+Musical	7|Producers, The (1968)|4,14|658
+Musical	8|West Side Story (1961)|4,06|761
+Musical	9|King and I, The (1956)|3,95|372
+Musical	10|On the Town (1949)|3,94|169
+Mystery	1|Rear Window (1954)|4,48|1050
+Mystery	2|Third Man, The (1949)|4,45|480
+Mystery	3|Maltese Falcon, The (1941)|4,40|1043
+Mystery	4|Chinatown (1974)|4,34|1185
+Mystery	5|Big Sleep, The (1946)|4,31|541
+Mystery	6|Vertigo (1958)|4,27|905
+Mystery	7|Conversation, The (1974)|4,25|453
+Mystery	8|Thin Man, The (1934)|4,24|292
+Mystery	9|Anatomy of a Murder (1959)|4,23|199
+Mystery	10|L.A. Confidential (1997)|4,22|2288
+Romance	1|Casablanca (1942)|4,41|1669
+Romance	2|City Lights (1931)|4,39|271
+Romance	3|Princess Bride, The (1987)|4,30|2318
+Romance	4|Philadelphia Story, The (1940)|4,30|582
+Romance	5|Notorious (1946)|4,29|445
+Romance	6|Cinema Paradiso (1988)|4,29|615
+Romance	7|Singin' in the Rain (1952)|4,28|751
+Romance	8|African Queen, The (1951)|4,25|1057
+Romance	9|Graduate, The (1967)|4,25|1261
+Romance	10|Run Lola Run (Lola rennt) (1998)|4,22|1072
+Sci-Fi	1|Star Wars: Episode IV - A New Hope (1977)|4,45|2991
+Sci-Fi	2|Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)|4,45|1367
+Sci-Fi	3|Matrix, The (1999)|4,32|2590
+Sci-Fi	4|Star Wars: Episode V - The Empire Strikes Back (1980)|4,29|2990
+Sci-Fi	5|Blade Runner (1982)|4,27|1800
+Sci-Fi	6|Alien (1979)|4,16|2024
+Sci-Fi	7|Terminator, The (1984)|4,15|2098
+Sci-Fi	8|Day the Earth Stood Still, The (1951)|4,14|559
+Sci-Fi	9|Aliens (1986)|4,13|1820
+Sci-Fi	10|Brazil (1985)|4,10|913
+Thriller	1|Close Shave, A (1995)|4,52|657
+Thriller	2|Usual Suspects, The (1995)|4,52|1783
+Thriller	3|Rear Window (1954)|4,48|1050
+Thriller	4|Third Man, The (1949)|4,45|480
+Thriller	5|Sixth Sense, The (1999)|4,41|2459
+Thriller	6|North by Northwest (1959)|4,38|1315
+Thriller	7|Silence of the Lambs, The (1991)|4,35|2578
+Thriller	8|Chinatown (1974)|4,34|1185
+Thriller	9|Manchurian Candidate, The (1962)|4,33|765
+Thriller	10|Matrix, The (1999)|4,32|2590
+War	1|Schindler's List (1993)|4,51|2304
+War	2|Paths of Glory (1957)|4,47|230
+War	3|Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963)|4,45|1367
+War	4|Casablanca (1942)|4,41|1669
+War	5|Lawrence of Arabia (1962)|4,40|831
+War	6|Bridge on the River Kwai, The (1957)|4,39|938
+War	7|Great Escape, The (1963)|4,38|696
+War	8|Grand Illusion (Grande illusion, La) (1937)|4,34|165
+War	9|Saving Private Ryan (1998)|4,34|2653
+War	10|Boat, The (Das Boot) (1981)|4,30|1001
+Western	1|Yojimbo (1961)|4,40|215
+Western	2|Butch Cassidy and the Sundance Kid (1969)|4,22|1419
+Western	3|High Noon (1952)|4,18|403
+Western	4|Good, The Bad and The Ugly, The (1966)|4,13|822
+Western	5|Unforgiven (1992)|4,09|997
+Western	6|Wild Bunch, The (1969)|4,09|264
+Western	7|Searchers, The (1956)|4,09|245
+Western	8|Blazing Saddles (1974)|4,05|1119
+Western	9|Little Big Man (1970)|4,04|591
+Western	10|Outlaw Josey Wales, The (1976)|4,04|365
